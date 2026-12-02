@@ -51,7 +51,7 @@ export const REPO_TO_SLUG: Record<string, string> = {
   'effort-curves': 'effort-curve',
   bikefit: 'bikefitter',
   'herdr-plugins': 'herdr-plugins',
-  switchyard: 'switchyard',
+  pifi: 'pifi',
   'pymc-cache': 'pymc-cache',
   'pymc-monitor': 'pymc-monitor',
   'marimo-blog': 'marimo-blog',

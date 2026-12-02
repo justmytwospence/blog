@@ -54,7 +54,7 @@ describe('portfolio activity rollup', () => {
     expect(projectNames['opencode-plugins']).toBeUndefined();
     const visible = new Set(getTopLevelProjects().map(project => project.slug));
     for (const slug of Object.values(REPO_TO_SLUG)) expect(visible.has(slug)).toBe(true);
-    for (const repo of ['tmux-agents', 'pi-brokered-auth', 'aac-touchid', 'agent-scrub', 'switchyard', 'herdr-plugins']) {
+    for (const repo of ['tmux-agents', 'pi-brokered-auth', 'aac-touchid', 'agent-scrub', 'pifi', 'herdr-plugins']) {
       expect(REPO_TO_SLUG[repo]).toBe(repo);
     }
     expect(REPO_TO_SLUG.firsttracks).toBe('uphill-ski');

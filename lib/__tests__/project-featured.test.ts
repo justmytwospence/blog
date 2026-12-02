@@ -27,7 +27,7 @@ describe('featured projects', () => {
   const featured = getFeaturedContent().projects;
 
   it('features eight projects in editorial order', () => {
-    expect(featured.map((p) => p.slug)).toEqual(['uphill-ski', 'effort-curve', 'bikefitter', 'groundcover', 'pi-plugins', 'bayesdag', 'inoink', 'switchyard']);
+    expect(featured.map((p) => p.slug)).toEqual(['uphill-ski', 'effort-curve', 'bikefitter', 'groundcover', 'pi-plugins', 'bayesdag', 'inoink', 'pifi']);
   });
 
   it('gives every featured project a hero image and a story', () => {

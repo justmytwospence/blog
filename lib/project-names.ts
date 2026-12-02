@@ -71,7 +71,7 @@ const projectNames: Record<string, string> = {
   'effort-curve': 'Effort Curve',
   bikefitter: 'Bikefitter',
   'herdr-plugins': 'Herdr plugins',
-  switchyard: 'Switchyard',
+  pifi: 'PiFi',
   'wellness-lab': 'Wellness Lab',
   'herdr-cycle': 'herdr-cycle',
   'herdr-sort-spaces': 'herdr-sort-spaces',
