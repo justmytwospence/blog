@@ -2,6 +2,12 @@
   "mcp": {
     "vercel": {
       "enabled": true
+    },
+    "inoreader": {
+      "enabled": true
+    },
+    "cloudflare": {
+      "enabled": true
     }
   },
   "permission": {

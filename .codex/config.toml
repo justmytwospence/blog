@@ -21,3 +21,9 @@ extends = "self"
 "~/Desktop" = "read"
 "~/Library/Mobile Documents" = "read"
 "~/Library/Application Support/aac-touchid" = "read"
+
+[mcp_servers.inoreader]
+enabled = true
+
+[mcp_servers.cloudflare]
+enabled = true
