@@ -8,10 +8,6 @@ args = [
     "--browserUrl=http://127.0.0.1:5858",
 ]
 
-[mcp_servers.vercel]
-enabled = true
-url = "https://mcp.vercel.com"
-
 [permissions.project]
 extends = "self"
 

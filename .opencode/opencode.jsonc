@@ -1,15 +1,4 @@
 {
-  "mcp": {
-    "vercel": {
-      "enabled": true
-    },
-    "inoreader": {
-      "enabled": true
-    },
-    "cloudflare": {
-      "enabled": true
-    }
-  },
   "permission": {
     "external_directory": {
       "{env:HOME}/Projects/**": "allow",
